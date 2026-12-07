@@ -28,7 +28,7 @@ format = "%a %d %b  %H:%M"
 pub const SECTIONS: [&str; 3] = ["modules-left", "modules-center", "modules-right"];
 
 /// Module kinds that can be added, as (config name, label).
-pub const KINDS: [(&str, &str); 13] = [
+pub const KINDS: [(&str, &str); 14] = [
     ("clock", "Clock"),
     ("cpu", "CPU"),
     ("memory", "Memory"),
@@ -36,6 +36,7 @@ pub const KINDS: [(&str, &str); 13] = [
     ("network", "Network"),
     ("volume", "Volume"),
     ("bluetooth", "Bluetooth"),
+    ("notifications", "Notifications (history and do-not-disturb)"),
     ("launcher", "Launcher (apps menu)"),
     ("taskbar", "Taskbar (apps and windows)"),
     ("workspaces", "Workspaces"),
@@ -578,6 +579,7 @@ pub fn default_icon(kind: &str) -> &'static str {
         "taskbar" => "app",
         "group" => "apps",
         "launcher" => "cat",
+        "notifications" => "bell",
         _ => "",
     }
 }
